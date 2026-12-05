@@ -1,0 +1,11 @@
+id = "hold_zoom"
+name = "Hold Zoom"
+version = "1.0.0"
+description = "Zoom per Taste (C, in Options > Mods änderbar): halten zum Zoomen, Mausrad ändert die Stärke. Oder /zoom, /zoom off, /zoom <1.5-10> (auch fürs Handy)."
+authors = ["David"]
+api = "0.1"
+side = "client"
+capabilities = ["input", "render", "storage"]
+experimental = ["input", "render"]
+minecraft = "26.3"
+license = "Mod Test3 License V1.0"
